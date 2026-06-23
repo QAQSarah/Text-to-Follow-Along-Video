@@ -1,0 +1,1388 @@
+[
+    {
+        "word": "a",
+        "phonetic": "/ə/",
+        "meaning": "art. 一（个）",
+        "example": "A great bay window looked out on the lake.",
+        "example_cn": "一扇巨大的凸窗俯瞰着湖泊。"
+    },
+    {
+        "word": "able",
+        "phonetic": "/ˈeɪbəl/",
+        "meaning": "a. 能够的",
+        "example": "You'll be able to read in peace.",
+        "example_cn": "你将能够安静地阅读。"
+    },
+    {
+        "word": "about",
+        "phonetic": "/əˈbaʊt/",
+        "meaning": "prep. & ad. 关于；大约",
+        "example": "I don't understand what you are talking about.",
+        "example_cn": "我不明白你在说什么。"
+    },
+    {
+        "word": "above",
+        "phonetic": "/əˈbʌv/",
+        "meaning": "prep. 在……上方",
+        "example": "The temperature was just above freezing.",
+        "example_cn": "温度刚好在冰点以上。"
+    },
+    {
+        "word": "across",
+        "phonetic": "/əˈkrɔːs/",
+        "meaning": "prep. 横过",
+        "example": "He scrawled his name across the bill.",
+        "example_cn": "他在账单上草草地签了名。"
+    },
+    {
+        "word": "active",
+        "phonetic": "/ˈæktɪv/",
+        "meaning": "a. 活跃的",
+        "example": "Guerrilla groups are active in the province.",
+        "example_cn": "游击队在该省很活跃。"
+    },
+    {
+        "word": "actual",
+        "phonetic": "/ˈæktʃuəl/",
+        "meaning": "a. 实际的",
+        "example": "The actual cost was higher than expected.",
+        "example_cn": "实际成本比预期的要高。"
+    },
+    {
+        "word": "add",
+        "phonetic": "/æd/",
+        "meaning": "v. 增加",
+        "example": "Add the two numbers together.",
+        "example_cn": "把这两个数字相加。"
+    },
+    {
+        "word": "afraid",
+        "phonetic": "/əˈfreɪd/",
+        "meaning": "a. 害怕的",
+        "example": "He was afraid the revolution would fail.",
+        "example_cn": "他担心革命会失败。"
+    },
+    {
+        "word": "after",
+        "phonetic": "/ˈæftər/",
+        "meaning": "prep. 在……之后",
+        "example": "We left after dinner.",
+        "example_cn": "我们晚餐后离开了。"
+    },
+    {
+        "word": "again",
+        "phonetic": "/əˈɡen/",
+        "meaning": "ad. 再一次",
+        "example": "Could you say that again?",
+        "example_cn": "你能再说一遍吗？"
+    },
+    {
+        "word": "against",
+        "phonetic": "/əˈɡenst/",
+        "meaning": "prep. 反对",
+        "example": "I have nothing against the plan.",
+        "example_cn": "我不反对这个计划。"
+    },
+    {
+        "word": "age",
+        "phonetic": "/eɪdʒ/",
+        "meaning": "n. 年龄",
+        "example": "He left school at the age of 16.",
+        "example_cn": "他16岁时离开了学校。"
+    },
+    {
+        "word": "ago",
+        "phonetic": "/əˈɡoʊ/",
+        "meaning": "ad. 以前",
+        "example": "He joined the army five years ago.",
+        "example_cn": "他五年前参军了。"
+    },
+    {
+        "word": "agree",
+        "phonetic": "/əˈɡriː/",
+        "meaning": "v. 同意",
+        "example": "I agree with every word you said.",
+        "example_cn": "我同意你说的每一个字。"
+    },
+    {
+        "word": "ahead",
+        "phonetic": "/əˈhed/",
+        "meaning": "ad. 在前面",
+        "example": "A bigger battle is ahead for us.",
+        "example_cn": "一场更大的战斗在前面等着我们。"
+    },
+    {
+        "word": "air",
+        "phonetic": "/eər/",
+        "meaning": "n. 空气",
+        "example": "The air was filled with smoke.",
+        "example_cn": "空气中弥漫着烟雾。"
+    },
+    {
+        "word": "all",
+        "phonetic": "/ɔːl/",
+        "meaning": "a. & pron. 全部",
+        "example": "All the doors were locked.",
+        "example_cn": "所有的门都锁着。"
+    },
+    {
+        "word": "allow",
+        "phonetic": "/əˈlaʊ/",
+        "meaning": "v. 允许",
+        "example": "They don't allow smoking here.",
+        "example_cn": "这里不允许吸烟。"
+    },
+    {
+        "word": "almost",
+        "phonetic": "/ˈɔːlmoʊst/",
+        "meaning": "ad. 几乎",
+        "example": "Almost everyone agreed.",
+        "example_cn": "几乎每个人都同意了。"
+    },
+    {
+        "word": "alone",
+        "phonetic": "/əˈloʊn/",
+        "meaning": "a. & ad. 单独的",
+        "example": "She felt so alone.",
+        "example_cn": "她感到非常孤单。"
+    },
+    {
+        "word": "along",
+        "phonetic": "/əˈlɔːŋ/",
+        "meaning": "prep. 沿着",
+        "example": "We walked along the river.",
+        "example_cn": "我们沿着河走。"
+    },
+    {
+        "word": "already",
+        "phonetic": "/ɔːlˈredi/",
+        "meaning": "ad. 已经",
+        "example": "He had already left.",
+        "example_cn": "他已经离开了。"
+    },
+    {
+        "word": "also",
+        "phonetic": "/ˈɔːlsoʊ/",
+        "meaning": "ad. 也",
+        "example": "She also plays the piano.",
+        "example_cn": "她也会弹钢琴。"
+    },
+    {
+        "word": "although",
+        "phonetic": "/ɔːlˈðoʊ/",
+        "meaning": "conj. 虽然",
+        "example": "Although it rained, we went out.",
+        "example_cn": "虽然下雨了，我们还是出去了。"
+    },
+    {
+        "word": "always",
+        "phonetic": "/ˈɔːlweɪz/",
+        "meaning": "ad. 总是",
+        "example": "He always arrives early.",
+        "example_cn": "他总是早到。"
+    },
+    {
+        "word": "among",
+        "phonetic": "/əˈmʌŋ/",
+        "meaning": "prep. 在……之中",
+        "example": "She was among the first to arrive.",
+        "example_cn": "她是最早到达的人之一。"
+    },
+    {
+        "word": "and",
+        "phonetic": "/ænd/",
+        "meaning": "conj. 和",
+        "example": "He opened the door and walked in.",
+        "example_cn": "他打开门走了进去。"
+    },
+    {
+        "word": "angry",
+        "phonetic": "/ˈæŋɡri/",
+        "meaning": "a. 生气的",
+        "example": "Are you angry with me?",
+        "example_cn": "你在生我的气吗？"
+    },
+    {
+        "word": "animal",
+        "phonetic": "/ˈænɪməl/",
+        "meaning": "n. 动物",
+        "example": "The animal was hiding in the bushes.",
+        "example_cn": "那只动物躲在灌木丛里。"
+    },
+    {
+        "word": "another",
+        "phonetic": "/əˈnʌðər/",
+        "meaning": "pron. 另一个",
+        "example": "Would you like another cup?",
+        "example_cn": "你想再来一杯吗？"
+    },
+    {
+        "word": "answer",
+        "phonetic": "/ˈænsər/",
+        "meaning": "n. & v. 回答",
+        "example": "I never got a satisfactory answer.",
+        "example_cn": "我从未得到一个满意的答复。"
+    },
+    {
+        "word": "any",
+        "phonetic": "/ˈeni/",
+        "meaning": "a. & pron. 任何",
+        "example": "Do you have any questions?",
+        "example_cn": "你有什么问题吗？"
+    },
+    {
+        "word": "appear",
+        "phonetic": "/əˈpɪr/",
+        "meaning": "v. 出现",
+        "example": "A ship appeared on the horizon.",
+        "example_cn": "一艘船出现在地平线上。"
+    },
+    {
+        "word": "apple",
+        "phonetic": "/ˈæpəl/",
+        "meaning": "n. 苹果",
+        "example": "She ate a green apple.",
+        "example_cn": "她吃了一个青苹果。"
+    },
+    {
+        "word": "are",
+        "phonetic": "/ɑːr/",
+        "meaning": "v. 是",
+        "example": "They are ready to leave.",
+        "example_cn": "他们准备好出发了。"
+    },
+    {
+        "word": "area",
+        "phonetic": "/ˈeriə/",
+        "meaning": "n. 地区",
+        "example": "The area is rich in minerals.",
+        "example_cn": "这个地区矿产丰富。"
+    },
+    {
+        "word": "arm",
+        "phonetic": "/ɑːrm/",
+        "meaning": "n. 手臂",
+        "example": "She stretched her arms out.",
+        "example_cn": "她伸开了双臂。"
+    },
+    {
+        "word": "arrive",
+        "phonetic": "/əˈraɪv/",
+        "meaning": "v. 到达",
+        "example": "Fresh groups of guests arrived.",
+        "example_cn": "新的客人团体陆续到达。"
+    },
+    {
+        "word": "art",
+        "phonetic": "/ɑːrt/",
+        "meaning": "n. 艺术",
+        "example": "He studied art in college.",
+        "example_cn": "他在大学学习艺术。"
+    },
+    {
+        "word": "as",
+        "phonetic": "/æz/",
+        "meaning": "conj. 当……时；如同",
+        "example": "Do as I do.",
+        "example_cn": "照我做的那样做。"
+    },
+    {
+        "word": "ask",
+        "phonetic": "/æsk/",
+        "meaning": "v. 询问",
+        "example": "We asked her to describe her hobby.",
+        "example_cn": "我们请她描述一下她的爱好。"
+    },
+    {
+        "word": "at",
+        "phonetic": "/æt/",
+        "meaning": "prep. 在",
+        "example": "I looked at the clock.",
+        "example_cn": "我看了看钟。"
+    },
+    {
+        "word": "attack",
+        "phonetic": "/əˈtæk/",
+        "meaning": "v. & n. 攻击",
+        "example": "They attacked at dawn.",
+        "example_cn": "他们在黎明时发动了攻击。"
+    },
+    {
+        "word": "attempt",
+        "phonetic": "/əˈtempt/",
+        "meaning": "n. & v. 尝试",
+        "example": "He attempted to escape.",
+        "example_cn": "他试图逃跑。"
+    },
+    {
+        "word": "audience",
+        "phonetic": "/ˈɔːdiəns/",
+        "meaning": "n. 观众",
+        "example": "The audience applauded loudly.",
+        "example_cn": "观众大声鼓掌。"
+    },
+    {
+        "word": "author",
+        "phonetic": "/ˈɔːθər/",
+        "meaning": "n. 作者",
+        "example": "The author signed my book.",
+        "example_cn": "作者在我的书上签了名。"
+    },
+    {
+        "word": "available",
+        "phonetic": "/əˈveɪləbl/",
+        "meaning": "a. 可获得的",
+        "example": "Tickets are available online.",
+        "example_cn": "票可以在网上购买。"
+    },
+    {
+        "word": "avoid",
+        "phonetic": "/əˈvɔɪd/",
+        "meaning": "v. 避免",
+        "example": "Try to avoid mistakes.",
+        "example_cn": "尽量避免错误。"
+    },
+    {
+        "word": "away",
+        "phonetic": "/əˈweɪ/",
+        "meaning": "ad. 离开",
+        "example": "He ran away quickly.",
+        "example_cn": "他迅速地跑开了。"
+    },
+    {
+        "word": "Agile",
+        "phonetic": "",
+        "meaning": "adj. 敏捷的",
+        "example": "Our team uses agile methodology for development.",
+        "example_cn": "我们团队使用敏捷方法进行开发。"
+    },
+    {
+        "word": "Key Performance Indicator",
+        "phonetic": "",
+        "meaning": "关键绩效指标",
+        "example": "Define the key performance indicators for the project.",
+        "example_cn": "定义项目的关键绩效指标。"
+    },
+    {
+        "word": "Changelog",
+        "phonetic": "",
+        "meaning": "n. 更新日志",
+        "example": "Check the changelog for the latest updates.",
+        "example_cn": "查看更新日志了解最新更新。"
+    },
+    {
+        "word": "Cloud",
+        "phonetic": "",
+        "meaning": "n. 云",
+        "example": "We host our application on the cloud.",
+        "example_cn": "我们在云上托管我们的应用程序。"
+    },
+    {
+        "word": "Continuous Integration",
+        "phonetic": "",
+        "meaning": "持续集成",
+        "example": "Continuous integration means merging code frequently.",
+        "example_cn": "持续集成意味着频繁合并代码。"
+    },
+    {
+        "word": "Performance Test",
+        "phonetic": "",
+        "meaning": "性能测试",
+        "example": "Run performance tests to check response times.",
+        "example_cn": "运行性能测试来检查响应时间。"
+    },
+    {
+        "word": "Machine Learning",
+        "phonetic": "",
+        "meaning": "机器学习",
+        "example": "Machine learning is a subset of artificial intelligence that enables systems to learn from data.",
+        "example_cn": "机器学习是人工智能的一个子集，使系统能够从数据中学习。"
+    },
+    {
+        "word": "Roadmap",
+        "phonetic": "",
+        "meaning": "n. 路线图",
+        "example": "The roadmap shows our planned features for the next quarter.",
+        "example_cn": "路线图显示了我们下一季度的计划功能。"
+    },
+    {
+        "word": "Iteration",
+        "phonetic": "",
+        "meaning": "n. 迭代",
+        "example": "Each iteration processes one item from the list.",
+        "example_cn": "每次迭代处理列表中的一项。"
+    },
+    {
+        "word": "Test Set",
+        "phonetic": "",
+        "meaning": "测试集",
+        "example": "Evaluate the final model on the test set.",
+        "example_cn": "在测试集上评估最终模型。"
+    },
+    {
+        "word": "Market Size",
+        "phonetic": "",
+        "meaning": "市场规模",
+        "example": "Estimate the market size to assess the opportunity.",
+        "example_cn": "估计市场规模以评估机会。"
+    },
+    {
+        "word": "Interface",
+        "phonetic": "",
+        "meaning": "n. 接口",
+        "example": "Implement the interface to ensure the class has all required methods.",
+        "example_cn": "实现接口以确保类具有所有必需的方法。"
+    },
+    {
+        "word": "Bias",
+        "phonetic": "",
+        "meaning": "n. 偏差",
+        "example": "High bias leads to underfitting.",
+        "example_cn": "高偏差导致欠拟合。"
+    },
+    {
+        "word": "Go-to-Market",
+        "phonetic": "",
+        "meaning": "进入市场",
+        "example": "Develop a go-to-market strategy for the product.",
+        "example_cn": "为产品制定进入市场策略。"
+    },
+    {
+        "word": "Annotation",
+        "phonetic": "",
+        "meaning": "n. 注解",
+        "example": "Use the @Override annotation when overriding a superclass method.",
+        "example_cn": "重写父类方法时使用@Override注解。"
+    },
+    {
+        "word": "Epoch",
+        "phonetic": "",
+        "meaning": "n. 轮次/纪元",
+        "example": "Train the model for 50 epochs.",
+        "example_cn": "训练模型50个epoch。"
+    },
+    {
+        "word": "Timeline",
+        "phonetic": "",
+        "meaning": "n. 时间线",
+        "example": "What is the expected timeline for this project?",
+        "example_cn": "这个项目的预期时间线是什么？"
+    },
+    {
+        "word": "Allocation",
+        "phonetic": "",
+        "meaning": "n. 分配",
+        "example": "Memory allocation for new objects happens on the heap.",
+        "example_cn": "新对象的内存分配发生在堆上。"
+    },
+    {
+        "word": "SVM",
+        "phonetic": "",
+        "meaning": "支持向量机",
+        "example": "SVM is effective for high-dimensional classification problems.",
+        "example_cn": "SVM对高维分类问题有效。"
+    },
+    {
+        "word": "User Research",
+        "phonetic": "",
+        "meaning": "用户研究",
+        "example": "Conduct user research to understand customer needs.",
+        "example_cn": "进行用户研究以了解客户需求。"
+    },
+    {
+        "word": "Optional",
+        "phonetic": "",
+        "meaning": "n. 可选类",
+        "example": "Use Optional to handle null values more gracefully.",
+        "example_cn": "使用Optional更优雅地处理空值。"
+    },
+    {
+        "word": "Dense Layer",
+        "phonetic": "",
+        "meaning": "全连接层",
+        "example": "A dense layer connects every neuron to every neuron in the next layer.",
+        "example_cn": "全连接层将每个神经元连接到下一层的每个神经元。"
+    },
+    {
+        "word": "Quantitative Research",
+        "phonetic": "",
+        "meaning": "定量研究",
+        "example": "Quantitative research gives us numerical data about user behavior.",
+        "example_cn": "定量研究为我们提供关于用户行为的数值数据。"
+    },
+    {
+        "word": "Overload",
+        "phonetic": "",
+        "meaning": "v. 重载",
+        "example": "You can overload methods by having different parameter lists.",
+        "example_cn": "你可以通过不同的参数列表来重载方法。"
+    },
+    {
+        "word": "Layer Normalization",
+        "phonetic": "",
+        "meaning": "层归一化",
+        "example": "Layer normalization is commonly used in transformer models.",
+        "example_cn": "层归一化通常用于Transformer模型中。"
+    },
+    {
+        "word": "Power User",
+        "phonetic": "",
+        "meaning": "超级用户",
+        "example": "Power users often provide the most valuable feedback.",
+        "example_cn": "超级用户通常提供最有价值的反馈。"
+    },
+    {
+        "word": "DIP",
+        "phonetic": "",
+        "meaning": "依赖倒置原则",
+        "example": "DIP states that high-level modules should not depend on low-level modules.",
+        "example_cn": "依赖倒置原则指出高层模块不应该依赖低层模块。"
+    },
+    {
+        "word": "Kernel",
+        "phonetic": "",
+        "meaning": "n. 核",
+        "example": "The kernel size determines the receptive field of the convolution.",
+        "example_cn": "核大小决定了卷积的感受野。"
+    },
+    {
+        "word": "Activation",
+        "phonetic": "",
+        "meaning": "n. 激活",
+        "example": "Optimize the onboarding flow to improve activation rate.",
+        "example_cn": "优化入职流程以提高激活率。"
+    },
+    {
+        "word": "Comparable",
+        "phonetic": "",
+        "meaning": "adj. 可比较的",
+        "example": "Make the class comparable so it can be sorted in collections.",
+        "example_cn": "使类可比较，这样它就可以在集合中排序。"
+    },
+    {
+        "word": "Output Gate",
+        "phonetic": "",
+        "meaning": "输出门",
+        "example": "The output gate decides what the next hidden state should be.",
+        "example_cn": "输出门决定下一个隐藏状态应该是什么。"
+    },
+    {
+        "word": "CTR",
+        "phonetic": "",
+        "meaning": "点击率",
+        "example": "The CTR on the banner is only 0.5%, which is low.",
+        "example_cn": "横幅上的点击率只有0.5%，很低。"
+    },
+    {
+        "word": "State",
+        "phonetic": "",
+        "meaning": "n. 状态模式",
+        "example": "The state pattern allows an object to change behavior when its state changes.",
+        "example_cn": "状态模式允许对象在状态改变时改变行为。"
+    },
+    {
+        "word": "Sentiment Analysis",
+        "phonetic": "",
+        "meaning": "情感分析",
+        "example": "Use sentiment analysis to determine if customer reviews are positive or negative.",
+        "example_cn": "使用情感分析来确定客户评论是正面还是负面的。"
+    },
+    {
+        "word": "Capacity",
+        "phonetic": "",
+        "meaning": "n. 容量/能力",
+        "example": "Consider the teams capacity when planning the sprint.",
+        "example_cn": "规划冲刺时考虑团队的容量。"
+    },
+    {
+        "word": "TreeMap",
+        "phonetic": "",
+        "meaning": "树映射",
+        "example": "TreeMap stores key-value pairs sorted by the keys.",
+        "example_cn": "TreeMap按键排序存储键值对。"
+    },
+    {
+        "word": "Word Embedding",
+        "phonetic": "",
+        "meaning": "词嵌入",
+        "example": "Word embedding represents words as dense vectors in a continuous space.",
+        "example_cn": "词嵌入将单词表示为连续空间中的密集向量。"
+    },
+    {
+        "word": "Impact Effort Matrix",
+        "phonetic": "",
+        "meaning": "影响-努力矩阵",
+        "example": "Plot features on an impact effort matrix.",
+        "example_cn": "在影响-努力矩阵上绘制功能。"
+    },
+    {
+        "word": "Put",
+        "phonetic": "",
+        "meaning": "v. 放入",
+        "example": "Put the key-value pair into the map.",
+        "example_cn": "将键值对放入映射中。"
+    },
+    {
+        "word": "Intent Recognition",
+        "phonetic": "",
+        "meaning": "意图识别",
+        "example": "Intent recognition determines what the user wants to do.",
+        "example_cn": "意图识别确定用户想要做什么。"
+    },
+    {
+        "word": "Ideation",
+        "phonetic": "",
+        "meaning": "n. 构思",
+        "example": "Run an ideation workshop with the team.",
+        "example_cn": "与团队一起举办构思研讨会。"
+    },
+    {
+        "word": "Concurrent",
+        "phonetic": "",
+        "meaning": "adj. 并发的",
+        "example": "ConcurrentHashMap is designed for high-concurrency environments.",
+        "example_cn": "ConcurrentHashMap是为高并发环境设计的。"
+    },
+    {
+        "word": "Preprocessing",
+        "phonetic": "",
+        "meaning": "n. 预处理",
+        "example": "Text preprocessing includes cleaning, tokenization, and normalization.",
+        "example_cn": "文本预处理包括清理、分词和规范化。"
+    },
+    {
+        "word": "Scope Creep",
+        "phonetic": "",
+        "meaning": "范围蔓延",
+        "example": "Be careful of scope creep adding too many features.",
+        "example_cn": "注意范围蔓延会添加太多功能。"
+    },
+    {
+        "word": "BlockingQueue",
+        "phonetic": "",
+        "meaning": "阻塞队列",
+        "example": "A BlockingQueue waits for the queue to have space before adding elements.",
+        "example_cn": "阻塞队列在添加元素前等待队列有空间。"
+    },
+    {
+        "word": "Scrum",
+        "phonetic": "",
+        "meaning": "n. Scrum框架",
+        "example": "Our team uses Scrum for managing work.",
+        "example_cn": "我们的团队使用Scrum来管理工作。"
+    },
+    {
+        "word": "Wait",
+        "phonetic": "",
+        "meaning": "v. 等待",
+        "example": "The thread will wait until another thread calls notify on the same object.",
+        "example_cn": "线程将等待，直到另一个线程在同一对象上调用notify。"
+    },
+    {
+        "word": "CNN",
+        "phonetic": "",
+        "meaning": "卷积神经网络",
+        "example": "CNNs are the foundation of modern computer vision.",
+        "example_cn": "卷积神经网络是现代计算机视觉的基础。"
+    },
+    {
+        "word": "Backlog Refinement",
+        "phonetic": "",
+        "meaning": "待办列表细化",
+        "example": "Backlog refinement prepares stories for future sprints.",
+        "example_cn": "待办列表细化为未来的冲刺准备故事。"
+    },
+    {
+        "word": "Atomic",
+        "phonetic": "",
+        "meaning": "adj. 原子的",
+        "example": "Use atomic classes for lock-free thread-safe programming on single variables.",
+        "example_cn": "对单个变量使用原子类进行无锁线程安全编程。"
+    },
+    {
+        "word": "Rotation",
+        "phonetic": "",
+        "meaning": "n. 旋转",
+        "example": "Random rotation is a common data augmentation technique.",
+        "example_cn": "随机旋转是一种常见的数据增强技术。"
+    },
+    {
+        "word": "Risk Management",
+        "phonetic": "",
+        "meaning": "风险管理",
+        "example": "Good risk management prevents surprises.",
+        "example_cn": "良好的风险管理可以防止意外。"
+    },
+    {
+        "word": "Callback",
+        "phonetic": "",
+        "meaning": "n. 回调",
+        "example": "Register a callback to be executed when the asynchronous task completes.",
+        "example_cn": "注册一个回调，在异步任务完成时执行。"
+    },
+    {
+        "word": "Faster R-CNN",
+        "phonetic": "",
+        "meaning": "Faster R-CNN算法",
+        "example": "Faster R-CNN is a two-stage object detection method.",
+        "example_cn": "Faster R-CNN是一种两阶段目标检测方法。"
+    },
+    {
+        "word": "UAT",
+        "phonetic": "",
+        "meaning": "用户验收测试",
+        "example": "The customers will do UAT next week.",
+        "example_cn": "客户下周将进行用户验收测试。"
+    },
+    {
+        "word": "Thread Factory",
+        "phonetic": "",
+        "meaning": "线程工厂",
+        "example": "Use a custom thread factory to create threads with meaningful names.",
+        "example_cn": "使用自定义线程工厂创建有意义名称的线程。"
+    },
+    {
+        "word": "Face Detection",
+        "phonetic": "",
+        "meaning": "人脸检测",
+        "example": "Face detection locates human faces in images.",
+        "example_cn": "人脸检测在图像中定位人脸。"
+    },
+    {
+        "word": "Empirical Process Control",
+        "phonetic": "",
+        "meaning": "经验过程控制",
+        "example": "Scrum is based on empirical process control.",
+        "example_cn": "Scrum基于经验过程控制。"
+    },
+    {
+        "word": "Buffered",
+        "phonetic": "",
+        "meaning": "adj. 缓冲的",
+        "example": "Use a buffered reader for more efficient reading of large files.",
+        "example_cn": "使用缓冲读取器更高效地读取大文件。"
+    },
+    {
+        "word": "Prompt Engineering",
+        "phonetic": "",
+        "meaning": "提示工程",
+        "example": "Prompt engineering is the skill of designing effective prompts.",
+        "example_cn": "提示工程是设计有效提示的技能。"
+    },
+    {
+        "word": "Stickiness",
+        "phonetic": "",
+        "meaning": "n. 粘性",
+        "example": "Calculate stickiness as DAU divided by MAU.",
+        "example_cn": "将粘性计算为DAU除以MAU。"
+    },
+    {
+        "word": "Non-blocking",
+        "phonetic": "",
+        "meaning": "adj. 非阻塞的",
+        "example": "Non-blocking IO allows a thread to do other work while waiting for data.",
+        "example_cn": "非阻塞IO允许线程在等待数据时做其他工作。"
+    },
+    {
+        "word": "Knowledge Base",
+        "phonetic": "",
+        "meaning": "知识库",
+        "example": "Build a knowledge base of your companys documentation.",
+        "example_cn": "构建你公司文档的知识库。"
+    },
+    {
+        "word": "Onboarding",
+        "phonetic": "",
+        "meaning": "n. 入职/引导",
+        "example": "Optimize the onboarding flow to improve activation.",
+        "example_cn": "优化入职流程以提高激活率。"
+    },
+    {
+        "word": "ZipOutputStream",
+        "phonetic": "",
+        "meaning": "压缩输出流",
+        "example": "Create a ZipOutputStream to write files into a zip archive.",
+        "example_cn": "创建ZipOutputStream将文件写入zip归档。"
+    },
+    {
+        "word": "Encoder",
+        "phonetic": "",
+        "meaning": "n. 编码器",
+        "example": "BERT uses an encoder-only transformer architecture.",
+        "example_cn": "BERT使用仅编码器的Transformer架构。"
+    },
+    {
+        "word": "CTR",
+        "phonetic": "",
+        "meaning": "点击率",
+        "example": "Improve the CTR of the call-to-action button.",
+        "example_cn": "提高行动号召按钮的点击率。"
+    },
+    {
+        "word": "Disconnect",
+        "phonetic": "",
+        "meaning": "v. 断开连接",
+        "example": "Always disconnect from the server when you are done.",
+        "example_cn": "完成后始终断开与服务器的连接。"
+    },
+    {
+        "word": "Mistral",
+        "phonetic": "",
+        "meaning": "Mistral模型",
+        "example": "Mistral models are known for their efficiency and performance.",
+        "example_cn": "Mistral模型以其效率和性能而闻名。"
+    },
+    {
+        "word": "Variant",
+        "phonetic": "",
+        "meaning": "n. 变体",
+        "example": "We are testing two variants of the landing page.",
+        "example_cn": "我们正在测试着陆页的两个变体。"
+    },
+    {
+        "word": "POST",
+        "phonetic": "",
+        "meaning": "POST方法",
+        "example": "Send form data using a POST request.",
+        "example_cn": "使用POST请求发送表单数据。"
+    },
+    {
+        "word": "Action",
+        "phonetic": "",
+        "meaning": "n. 动作",
+        "example": "The agent chooses an action based on the current state.",
+        "example_cn": "智能体根据当前状态选择动作。"
+    },
+    {
+        "word": "UI",
+        "phonetic": "",
+        "meaning": "用户界面",
+        "example": "The UI design needs to be consistent across all pages.",
+        "example_cn": "UI设计需要在所有页面上保持一致。"
+    },
+    {
+        "word": "Reverse Proxy",
+        "phonetic": "",
+        "meaning": "反向代理",
+        "example": "Nginx is commonly used as a reverse proxy.",
+        "example_cn": "Nginx通常用作反向代理。"
+    },
+    {
+        "word": "Markov Decision Process",
+        "phonetic": "",
+        "meaning": "马尔可夫决策过程",
+        "example": "A Markov decision process provides a mathematical framework for modeling decision making.",
+        "example_cn": "马尔可夫决策过程为决策建模提供了数学框架。"
+    },
+    {
+        "word": "Prototype",
+        "phonetic": "",
+        "meaning": "n. 原型",
+        "example": "Build an interactive prototype to test with users.",
+        "example_cn": "构建交互式原型与用户一起测试。"
+    },
+    {
+        "word": "Column",
+        "phonetic": "",
+        "meaning": "n. 列",
+        "example": "Each column in the table represents a different attribute.",
+        "example_cn": "表中的每一列代表不同的属性。"
+    },
+    {
+        "word": "TRPO",
+        "phonetic": "",
+        "meaning": "信任区域策略优化",
+        "example": "TRPO is an earlier policy optimization method that PPO builds on.",
+        "example_cn": "信任区域策略优化是PPO所基于的早期策略优化方法。"
+    },
+    {
+        "word": "Affordance",
+        "phonetic": "",
+        "meaning": "n. 可供性",
+        "example": "Buttons should have clear affordance - they should look clickable.",
+        "example_cn": "按钮应该有清晰的可供性——它们看起来应该是可点击的。"
+    },
+    {
+        "word": "Repository",
+        "phonetic": "",
+        "meaning": "n. 仓库/数据访问层",
+        "example": "Create a Repository interface for database operations.",
+        "example_cn": "创建Repository接口用于数据库操作。"
+    },
+    {
+        "word": "Multi-Armed Bandit",
+        "phonetic": "",
+        "meaning": "多臂老虎机",
+        "example": "The multi-armed bandit problem is a simpler version of RL with only one state.",
+        "example_cn": "多臂老虎机问题是只有一个状态的更简单的强化学习版本。"
+    },
+    {
+        "word": "Tab",
+        "phonetic": "",
+        "meaning": "n. 标签页",
+        "example": "Organize content with tabs.",
+        "example_cn": "用标签页组织内容。"
+    },
+    {
+        "word": "Redis",
+        "phonetic": "",
+        "meaning": "Redis数据库",
+        "example": "Use Redis as a cache to improve application performance.",
+        "example_cn": "使用Redis作为缓存来提高应用程序性能。"
+    },
+    {
+        "word": "MLOps",
+        "phonetic": "",
+        "meaning": "机器学习运维",
+        "example": "MLOps combines machine learning with DevOps practices.",
+        "example_cn": "机器学习运维将机器学习与DevOps实践相结合。"
+    },
+    {
+        "word": "API",
+        "phonetic": "",
+        "meaning": "应用程序接口",
+        "example": "Expose the model through a REST API.",
+        "example_cn": "通过REST API公开模型。"
+    },
+    {
+        "word": "Pod",
+        "phonetic": "",
+        "meaning": "n. Pod",
+        "example": "Each pod in Kubernetes runs one or more containers.",
+        "example_cn": "Kubernetes中的每个Pod运行一个或多个容器。"
+    },
+    {
+        "word": "Feature Store",
+        "phonetic": "",
+        "meaning": "特征存储",
+        "example": "Use a feature store to manage and share features across teams.",
+        "example_cn": "使用特征存储来跨团队管理和共享特征。"
+    },
+    {
+        "word": "MLflow",
+        "phonetic": "",
+        "meaning": "MLflow平台",
+        "example": "MLflow is a popular platform for managing the ML lifecycle.",
+        "example_cn": "MLflow是一个流行的管理ML生命周期的平台。"
+    },
+    {
+        "word": "Canary Release",
+        "phonetic": "",
+        "meaning": "金丝雀发布",
+        "example": "Deploy the new model using a canary release strategy.",
+        "example_cn": "使用金丝雀发布策略部署新模型。"
+    },
+    {
+        "word": "TensorRT",
+        "phonetic": "",
+        "meaning": "TensorRT",
+        "example": "Use TensorRT for optimized inference on NVIDIA GPUs.",
+        "example_cn": "使用TensorRT在NVIDIA GPU上进行优化推理。"
+    },
+    {
+        "word": "Serverless",
+        "phonetic": "",
+        "meaning": "adj. 无服务器的",
+        "example": "Consider serverless deployment for models with variable traffic.",
+        "example_cn": "对于流量可变的模型，考虑无服务器部署。"
+    },
+    {
+        "word": "SLA",
+        "phonetic": "",
+        "meaning": "服务级别协议",
+        "example": "Define an SLA for model availability and performance.",
+        "example_cn": "为模型可用性和性能定义服务级别协议。"
+    },
+    {
+        "word": "Soft Launch",
+        "phonetic": "",
+        "meaning": "软发布",
+        "example": "Do a soft launch to test the market response.",
+        "example_cn": "进行软发布来测试市场反应。"
+    },
+    {
+        "word": "Data Preprocessing",
+        "phonetic": "",
+        "meaning": "数据预处理",
+        "example": "Data preprocessing is a critical step in machine learning.",
+        "example_cn": "数据预处理是机器学习中的关键步骤。"
+    },
+    {
+        "word": "SaaS",
+        "phonetic": "",
+        "meaning": "软件即服务",
+        "example": "SaaS companies typically have recurring revenue.",
+        "example_cn": "SaaS公司通常有经常性收入。"
+    },
+    {
+        "word": "Configuration",
+        "phonetic": "",
+        "meaning": "n. 配置类",
+        "example": "Create a @Configuration class to define beans.",
+        "example_cn": "创建@Configuration类来定义bean。"
+    },
+    {
+        "word": "Log Transformation",
+        "phonetic": "",
+        "meaning": "对数变换",
+        "example": "Apply log transformation to skewed data.",
+        "example_cn": "对偏斜数据应用对数变换。"
+    },
+    {
+        "word": "First Mover Advantage",
+        "phonetic": "",
+        "meaning": "先发优势",
+        "example": "Being first gives you a first mover advantage.",
+        "example_cn": "成为第一给你先发优势。"
+    },
+    {
+        "word": "PutMapping",
+        "phonetic": "",
+        "meaning": "PUT映射",
+        "example": "Use @PutMapping for handling HTTP PUT requests.",
+        "example_cn": "使用@PutMapping处理HTTP PUT请求。"
+    },
+    {
+        "word": "Polynomial Features",
+        "phonetic": "",
+        "meaning": "多项式特征",
+        "example": "Generate polynomial features to capture non-linear relationships.",
+        "example_cn": "生成多项式特征以捕获非线性关系。"
+    },
+    {
+        "word": "Competitive Analysis",
+        "phonetic": "",
+        "meaning": "竞争分析",
+        "example": "Conduct a thorough competitive analysis.",
+        "example_cn": "进行彻底的竞争分析。"
+    },
+    {
+        "word": "OAuth2",
+        "phonetic": "",
+        "meaning": "OAuth2协议",
+        "example": "Implement OAuth2 for social login functionality.",
+        "example_cn": "为社交登录功能实现OAuth2。"
+    },
+    {
+        "word": "Lowercasing",
+        "phonetic": "",
+        "meaning": "n. 小写转换",
+        "example": "Apply lowercasing to standardize the text.",
+        "example_cn": "应用小写转换来标准化文本。"
+    },
+    {
+        "word": "Net Margin",
+        "phonetic": "",
+        "meaning": "净利率",
+        "example": "Net margin takes into account all expenses.",
+        "example_cn": "净利率考虑了所有费用。"
+    },
+    {
+        "word": "Service",
+        "phonetic": "",
+        "meaning": "n. 服务",
+        "example": "Each service in our system handles a specific business capability.",
+        "example_cn": "我们系统中的每个服务处理特定的业务能力。"
+    },
+    {
+        "word": "Class Imbalance",
+        "phonetic": "",
+        "meaning": "类别不平衡",
+        "example": "Handle class imbalance with techniques like SMOTE.",
+        "example_cn": "使用SMOTE等技术处理类别不平衡。"
+    },
+    {
+        "word": "Upsell",
+        "phonetic": "",
+        "meaning": "v./n. 追加销售",
+        "example": "Offer premium features as an upsell.",
+        "example_cn": "提供高级功能作为追加销售。"
+    },
+    {
+        "word": "Event-Driven",
+        "phonetic": "",
+        "meaning": "事件驱动",
+        "example": "Use an event-driven architecture for asynchronous communication.",
+        "example_cn": "使用事件驱动架构进行异步通信。"
+    },
+    {
+        "word": "Confusion Matrix",
+        "phonetic": "",
+        "meaning": "混淆矩阵",
+        "example": "Plot the confusion matrix to visualize classification results.",
+        "example_cn": "绘制混淆矩阵来可视化分类结果。"
+    },
+    {
+        "word": "NPS",
+        "phonetic": "",
+        "meaning": "净推荐值",
+        "example": "Track NPS to measure customer loyalty.",
+        "example_cn": "跟踪净推荐值来衡量客户忠诚度。"
+    },
+    {
+        "word": "Bulkhead",
+        "phonetic": "",
+        "meaning": "n. 舱壁/隔离",
+        "example": "Use the bulkhead pattern to isolate failures to specific services.",
+        "example_cn": "使用舱壁模式将故障隔离到特定服务。"
+    },
+    {
+        "word": "Root Mean Squared Error",
+        "phonetic": "",
+        "meaning": "均方根误差",
+        "example": "Root mean squared error is the square root of MSE.",
+        "example_cn": "均方根误差是MSE的平方根。"
+    },
+    {
+        "word": "Review",
+        "phonetic": "",
+        "meaning": "v./n. 评审",
+        "example": "Lets review the design together.",
+        "example_cn": "让我们一起评审设计。"
+    },
+    {
+        "word": "EAR",
+        "phonetic": "",
+        "meaning": "EAR文件",
+        "example": "Enterprise applications are packaged as EAR files.",
+        "example_cn": "企业应用程序打包为EAR文件。"
+    },
+    {
+        "word": "Overfitting",
+        "phonetic": "",
+        "meaning": "n. 过拟合",
+        "example": "Overfitting occurs when the model memorizes the training data.",
+        "example_cn": "当模型记住训练数据时会发生过拟合。"
+    },
+    {
+        "word": "Mentorship",
+        "phonetic": "",
+        "meaning": "n. 指导",
+        "example": "Establish a mentorship program for junior PMs.",
+        "example_cn": "为初级产品经理建立指导计划。"
+    },
+    {
+        "word": "Docker Compose",
+        "phonetic": "",
+        "meaning": "Docker编排工具",
+        "example": "Use Docker Compose to run multiple containers locally.",
+        "example_cn": "使用Docker Compose在本地运行多个容器。"
+    },
+    {
+        "word": "Grid Search",
+        "phonetic": "",
+        "meaning": "网格搜索",
+        "example": "Use grid search to explore hyperparameter combinations.",
+        "example_cn": "使用网格搜索来探索超参数组合。"
+    },
+    {
+        "word": "Experiment",
+        "phonetic": "",
+        "meaning": "n. 实验",
+        "example": "Run an experiment to test the idea.",
+        "example_cn": "运行实验来测试这个想法。"
+    },
+    {
+        "word": "Infrastructure as Code",
+        "phonetic": "",
+        "meaning": "基础设施即代码",
+        "example": "Use infrastructure as code to manage cloud resources.",
+        "example_cn": "使用基础设施即代码来管理云资源。"
+    },
+    {
+        "word": "CatBoost",
+        "phonetic": "",
+        "meaning": "类别提升",
+        "example": "CatBoost handles categorical features well.",
+        "example_cn": "类别提升很好地处理分类特征。"
+    },
+    {
+        "word": "Assertiveness",
+        "phonetic": "",
+        "meaning": "n. 自信",
+        "example": "Balance assertiveness with collaboration.",
+        "example_cn": "在自信与协作之间取得平衡。"
+    },
+    {
+        "word": "Mockito",
+        "phonetic": "",
+        "meaning": "Mockito模拟框架",
+        "example": "Use Mockito to mock dependencies in unit tests.",
+        "example_cn": "使用Mockito在单元测试中模拟依赖项。"
+    },
+    {
+        "word": "GRU",
+        "phonetic": "",
+        "meaning": "门控循环单元",
+        "example": "GRU has fewer gates than LSTM.",
+        "example_cn": "门控循环单元比LSTM有更少的门。"
+    },
+    {
+        "word": "Open Innovation",
+        "phonetic": "",
+        "meaning": "开放式创新",
+        "example": "Use open innovation to leverage external ideas.",
+        "example_cn": "使用开放式创新来利用外部想法。"
+    },
+    {
+        "word": "TDD",
+        "phonetic": "",
+        "meaning": "测试驱动开发",
+        "example": "Practice TDD to improve code quality and design.",
+        "example_cn": "实践TDD以提高代码质量和设计。"
+    },
+    {
+        "word": "Stable Diffusion",
+        "phonetic": "",
+        "meaning": "稳定扩散",
+        "example": "Stable Diffusion is a popular text-to-image model.",
+        "example_cn": "稳定扩散是一种流行的文本到图像模型。"
+    },
+    {
+        "word": "Network Effect",
+        "phonetic": "",
+        "meaning": "网络效应",
+        "example": "Social media platforms benefit from the network effect.",
+        "example_cn": "社交媒体平台受益于网络效应。"
+    },
+    {
+        "word": "Peer Review",
+        "phonetic": "",
+        "meaning": "同行评审",
+        "example": "Peer review helps catch bugs and improve code quality.",
+        "example_cn": "同行评审有助于发现缺陷并提高代码质量。"
+    },
+    {
+        "word": "Faster R-CNN",
+        "phonetic": "",
+        "meaning": "更快的R-CNN",
+        "example": "Faster R-CNN is a two-stage object detection model.",
+        "example_cn": "更快的R-CNN是一种两阶段目标检测模型。"
+    },
+    {
+        "word": "Generative AI",
+        "phonetic": "",
+        "meaning": "生成式AI",
+        "example": "Generative AI can create text, images, and more.",
+        "example_cn": "生成式AI可以创建文本、图像等。"
+    },
+    {
+        "word": "Caching",
+        "phonetic": "",
+        "meaning": "n. 缓存",
+        "example": "Implement caching to reduce database load.",
+        "example_cn": "实施缓存以减少数据库负载。"
+    },
+    {
+        "word": "Stable Diffusion",
+        "phonetic": "",
+        "meaning": "稳定扩散",
+        "example": "Stable Diffusion is a latent diffusion model for text-to-image.",
+        "example_cn": "稳定扩散是一种用于文本到图像的潜在扩散模型。"
+    },
+    {
+        "word": "Cybersecurity",
+        "phonetic": "",
+        "meaning": "n. 网络安全",
+        "example": "Invest in cybersecurity to protect user data.",
+        "example_cn": "投资网络安全以保护用户数据。"
+    },
+    {
+        "word": "Database Index",
+        "phonetic": "",
+        "meaning": "数据库索引",
+        "example": "Add a database index to speed up the query.",
+        "example_cn": "添加数据库索引以加速查询。"
+    },
+    {
+        "word": "LLM",
+        "phonetic": "",
+        "meaning": "大语言模型",
+        "example": "LLM can perform many NLP tasks without fine-tuning.",
+        "example_cn": "大语言模型可以在不进行微调的情况下执行许多NLP任务。"
+    },
+    {
+        "word": "Gig Worker",
+        "phonetic": "",
+        "meaning": "零工工作者",
+        "example": "Gig workers take on short-term projects.",
+        "example_cn": "零工工作者承担短期项目。"
+    },
+    {
+        "word": "Minification",
+        "phonetic": "",
+        "meaning": "n. 缩小",
+        "example": "Use minification to reduce the size of CSS and JavaScript files.",
+        "example_cn": "使用缩小来减小CSS和JavaScript文件的大小。"
+    },
+    {
+        "word": "Product Vision",
+        "phonetic": "",
+        "meaning": "产品愿景",
+        "example": "Communicate the product vision to the team.",
+        "example_cn": "向团队传达产品愿景。"
+    },
+    {
+        "word": "User Persona",
+        "phonetic": "",
+        "meaning": "用户画像",
+        "example": "Create user personas to represent target users.",
+        "example_cn": "创建用户画像来代表目标用户。"
+    },
+    {
+        "word": "Market Research",
+        "phonetic": "",
+        "meaning": "市场研究",
+        "example": "Conduct market research before building the product.",
+        "example_cn": "在构建产品之前进行市场研究。"
+    },
+    {
+        "word": "MVP",
+        "phonetic": "",
+        "meaning": "最小可行产品",
+        "example": "Build an MVP to validate the idea.",
+        "example_cn": "构建最小可行产品来验证想法。"
+    },
+    {
+        "word": "Launch",
+        "phonetic": "",
+        "meaning": "v./n. 发布",
+        "example": "The product launch is scheduled for next month.",
+        "example_cn": "产品发布定于下个月。"
+    },
+    {
+        "word": "Sprint Planning",
+        "phonetic": "",
+        "meaning": "冲刺规划",
+        "example": "Sprint planning happens at the start of each sprint.",
+        "example_cn": "冲刺规划在每个冲刺开始时进行。"
+    },
+    {
+        "word": "Scope Creep",
+        "phonetic": "",
+        "meaning": "范围蔓延",
+        "example": "Be careful of scope creep.",
+        "example_cn": "小心范围蔓延。"
+    },
+    {
+        "word": "Prioritization",
+        "phonetic": "",
+        "meaning": "n. 优先级排序",
+        "example": "Prioritization is a key PM skill.",
+        "example_cn": "优先级排序是产品经理的关键技能。"
+    },
+    {
+        "word": "Validated Learning",
+        "phonetic": "",
+        "meaning": "验证性学习",
+        "example": "Focus on validated learning over vanity metrics.",
+        "example_cn": "专注于验证性学习而非虚荣指标。"
+    },
+    {
+        "word": "JTBD",
+        "phonetic": "",
+        "meaning": "待完成的工作",
+        "example": "JTBD is a framework for understanding user needs.",
+        "example_cn": "待完成的工作是理解用户需求的框架。"
+    }
+]
