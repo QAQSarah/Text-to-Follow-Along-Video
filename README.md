@@ -1,4 +1,4 @@
-# SCSP — 教学跟读视频生成工具
+# Text-to-Follow-Along-Video — 教学跟读视频生成工具文本转跟读视频文本转跟读视频 
 
 一个离线命令行工具，将纯文本单词列表自动转换为带语音跟读的英语教学视频。
 
@@ -19,7 +19,7 @@ python generate.py generate output/lesson.json -o output/video.mp4
 
 ```
 words.txt ──► convert ──► lesson.json ──► generate ──► video.mp4
-              (text2lesson)               (builder+frames+tts)
+              (text2lesson)               (builder+frames+tts)（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）（text2lesson） （构建器+框架+语音合成）
                                                 │
                                      ┌──────────┼──────────┐
                                      ▼          ▼          ▼
